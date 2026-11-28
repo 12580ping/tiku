@@ -23,7 +23,7 @@
     "appVersion": "202",
     "appSize": "101.98K",
     "updateDate": "2026\/11\/28",
-    "downloadUrl": "https:\/\/下载地址",
+    "downloadUrl": "https:\/\/raw.githubusercontent.com\/12580ping\/tiku\/main\/Tiku_6.60.apk",
     "changelog": [
       "重绘主界面",
       "优化代码",
