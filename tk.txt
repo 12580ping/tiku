@@ -3,7 +3,7 @@
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
     "announceVersion": "20261128",
-    "maxPerDay": 1,
+    "maxPerDay": 10,
     "buttons": [
       { "text": "邮箱发送", "action": "backup_mail", "value": "" },
       { "text": "去更新", "action": "open_url", "value": "https://下载地址" },
