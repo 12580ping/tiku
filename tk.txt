@@ -3,7 +3,7 @@
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
     "announceVersion": "20261128",
-    "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱",
+    "extraNote": "是否通过邮件把题库提交给开发者整合？",
     "maxPerDay": 6,
     "buttons": [
       { "text": "邮箱发送", "action": "backup_mail", "value": "" },
@@ -13,8 +13,8 @@
   },
   "appUpdate": {
     "appName": "题库采集与答题",
-    "appVersion": "194",
-    "appSize": "0.75MB",
+    "appVersion": "200",
+    "appSize": "101.98K",
     "updateDate": "2026/11/28",
     "downloadUrl": "https://下载地址",
     "changelog": ["重绘主界面", "优化代码", "修复已知问题"],
