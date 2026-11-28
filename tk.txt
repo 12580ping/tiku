@@ -1,31 +1,33 @@
 {
   "announcement": {
-    "title": "6666",
-    "content": "25525363636\n52526263\n352526",
-    "announceVersion": "2026-11-27"
+    "title": "版本更新公告",
+    "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
+    "announceVersion": "20261128",
+    "maxPerDay": 1,
+    "buttons": [
+      { "text": "去更新", "action": "open_url", "value": "https://下载地址" },
+      { "text": "设置", "action": "open_activity", "value": "config" },
+      { "text": "知道了", "action": "close", "value": "" }
+    ]
   },
   "appUpdate": {
     "appName": "题库采集与答题",
-    "appVersion": "6.43",
-    "appSize": "3.75MB",
-    "updateDate": "2026\/11\/27",
-    "downloadUrl": "",
+    "appVersion": "192",
+    "appSize": "4.75MB",
+    "updateDate": "2026/11/28",
+    "downloadUrl": "https://下载地址",
     "changelog": [
-      "· 重绘主界面",
-      "· 优化代码",
-      "· 修复已知问题",
-      "· 增加新功能",
-      "· 提高稳定性",
-      "· 改善用户体验",
-      "· 其他"
+      "重绘主界面",
+      "优化代码",
+      "修复已知问题"
     ],
     "note": "",
     "extraNote": ""
   },
   "questionUpdate": {
-    "questionVersion": "20261127",
+    "questionVersion": "20261128",
     "questionCount": 510,
-    "questionUrl": "",
-    "updateTime": "2026-11-27"
+    "questionUrl": "https://raw.githubusercontent.com/12580ping/tiku/main/questions.json",
+    "updateTime": "2026-11-28 10:00"
   }
 }
