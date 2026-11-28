@@ -33,7 +33,7 @@
     "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱"
   },
   "questionUpdate": {
-    "questionVersion": "20261130",
+    "questionVersion": "20261131",
     "questionCount": 510,
     "questionUrl": "https:\/\/raw.githubusercontent.com\/12580ping\/tiku\/main\/510_20261128_124218.json",
     "updateTime": "2026-11-29 12:42"
