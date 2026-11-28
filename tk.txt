@@ -3,7 +3,7 @@
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
     "announceVersion": "20261129",
-    "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱",
+    "extraNote": "是否通过邮件把题库提交给开发者整合？",
     "maxPerDay": 6,
     "buttons": [
       {
