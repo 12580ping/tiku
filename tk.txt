@@ -3,16 +3,16 @@
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
     "announceVersion": "20261128",
-    "maxPerDay": 10,
+    "maxPerDay": 1,
     "buttons": [
       { "text": "去更新", "action": "open_url", "value": "https://下载地址" },
-      { "text": "设置", "action": "open_activity", "value": "config" },
+      { "text": "邮箱上传", "action": "backup_mail", "value": "" },
       { "text": "知道了", "action": "close", "value": "" }
     ]
   },
   "appUpdate": {
     "appName": "题库采集与答题",
-    "appVersion": "192",
+    "appVersion": "193",
     "appSize": "4.75MB",
     "updateDate": "2026/11/28",
     "downloadUrl": "https://下载地址",
