@@ -2,21 +2,28 @@
   "announcement": {
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
-    "announceVersion": "20261128",
+    "announceVersion": "20261129",
     "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱",
     "maxPerDay": 6,
     "buttons": [
-      { "text": "邮箱发送", "action": "backup_mail", "value": "" },
-      { "text": "知道了", "action": "close", "value": "" },
-      { "text": "去更新", "action": "open_url", "value": "https://下载地址" }
+      {
+        "text": "邮箱发送",
+        "action": "backup_mail",
+        "value": ""
+      },
+      {
+        "text": "知道了",
+        "action": "close",
+        "value": ""
+      }
     ]
   },
   "appUpdate": {
     "appName": "题库采集与答题",
-    "appVersion": "194",
-    "appSize": "4.75MB",
-    "updateDate": "2026/11/28",
-    "downloadUrl": "https://下载地址",
+    "appVersion": "200",
+    "appSize": "101.98K",
+    "updateDate": "2026\/11\/28",
+    "downloadUrl": "https:\/\/下载地址",
     "changelog": [
       "重绘主界面",
       "优化代码",
@@ -26,9 +33,9 @@
     "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱"
   },
   "questionUpdate": {
-    "questionVersion": "20261129",
+    "questionVersion": "20261130",
     "questionCount": 510,
-    "questionUrl": "https://raw.githubusercontent.com/12580ping/tiku/main/510_20261128_124218.json",
-    "updateTime": "2026-11-28 12:42"
+    "questionUrl": "https:\/\/raw.githubusercontent.com\/12580ping\/tiku\/main\/510_20261128_124218.json",
+    "updateTime": "2026-11-29 12:42"
   }
 }
