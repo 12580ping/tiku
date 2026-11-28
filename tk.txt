@@ -7,7 +7,7 @@
   "appUpdate": {
     "appName": "题库采集与答题",
     "appVersion": "6.43",
-    "appSize": "4.75MB",
+    "appSize": "3.75MB",
     "updateDate": "2026\/11\/27",
     "downloadUrl": "",
     "changelog": [
