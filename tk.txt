@@ -2,7 +2,7 @@
   "announcement": {
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
-    "announceVersion": "20261129",
+    "announceVersion": "20261130",
     "extraNote": "是否通过邮件把题库提交给开发者整合？",
     "maxPerDay": 6,
     "buttons": [
@@ -20,7 +20,7 @@
   },
   "appUpdate": {
     "appName": "题库采集与答题",
-    "appVersion": "200",
+    "appVersion": "201",
     "appSize": "101.98K",
     "updateDate": "2026\/11\/28",
     "downloadUrl": "https:\/\/下载地址",
