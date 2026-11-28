@@ -1,0 +1,31 @@
+{
+  "announcement": {
+    "title": "6666",
+    "content": "25525363636\n52526263\n352526",
+    "announceVersion": "2026-11-27"
+  },
+  "appUpdate": {
+    "appName": "题库采集与答题",
+    "appVersion": "6.43",
+    "appSize": "4.75MB",
+    "updateDate": "2026\/11\/27",
+    "downloadUrl": "",
+    "changelog": [
+      "· 重绘主界面",
+      "· 优化代码",
+      "· 修复已知问题",
+      "· 增加新功能",
+      "· 提高稳定性",
+      "· 改善用户体验",
+      "· 其他"
+    ],
+    "note": "",
+    "extraNote": ""
+  },
+  "questionUpdate": {
+    "questionVersion": "20261127",
+    "questionCount": 510,
+    "questionUrl": "",
+    "updateTime": "2026-11-27"
+  }
+}
