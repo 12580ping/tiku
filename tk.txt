@@ -2,12 +2,13 @@
   "announcement": {
     "title": "版本更新公告",
     "content": "· 修复已知问题\n· 优化题库加载速度\n· 提升整体稳定性",
-     "extraNote": "12345667"
     "announceVersion": "20261128",
-    "maxPerDay": 10,
+    "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱",
+    "maxPerDay": 6,
     "buttons": [
       { "text": "邮箱发送", "action": "backup_mail", "value": "" },
-      { "text": "知道了", "action": "close", "value": "" }
+      { "text": "知道了", "action": "close", "value": "" },
+      { "text": "去更新", "action": "open_url", "value": "https://下载地址" }
     ]
   },
   "appUpdate": {
@@ -16,13 +17,9 @@
     "appSize": "4.75MB",
     "updateDate": "2026/11/28",
     "downloadUrl": "https://下载地址",
-    "changelog": [
-      "重绘主界面",
-      "优化代码",
-      "修复已知问题"
-    ],
+    "changelog": ["重绘主界面", "优化代码", "修复已知问题"],
     "note": "",
-    "extraNote": ""
+    "extraNote": "高手在民间，失手在阴间\n天才在监狱,鬼才在地狱"
   },
   "questionUpdate": {
     "questionVersion": "20261128",
